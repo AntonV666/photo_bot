@@ -1,0 +1,34 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual environment ---
+.venv/
+
+# --- Environment variables ---
+.env
+.env.*
+
+# --- Bytecode cache ---
+*.egg-info/
+*.eggs/
+
+# --- Project-specific ---
+app/prompts.py
+app/__init__.py
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*~
+*.swp
+*.swo
+
+# --- Logs ---
+*.log
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
